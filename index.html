@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Save Trees</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: #f3fff5;
+            color: #333;
+        }
+
+        /* HERO */
+        header {
+            height: 100vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+                url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+        }
+
+        header p {
+            margin-top: 15px;
+            max-width: 600px;
+        }
+
+        header button {
+            margin-top: 25px;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 25px;
+            background: #28a745;
+            color: white;
+            cursor: pointer;
+        }
+
+        /* SECTION */
+        section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        h2 {
+            color: #2e8b57;
+            margin-bottom: 20px;
+        }
+
+        /* ADVANTAGES */
+        .advantages {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .box {
+            background: white;
+            margin: 15px;
+            padding: 25px;
+            width: 250px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: 0.3s;
+        }
+
+        .box:hover {
+            transform: translateY(-10px);
+        }
+
+        /* CALL TO ACTION */
+        .cta {
+            background: #2e8b57;
+            color: white;
+            padding: 50px 20px;
+        }
+
+        /* FOOTER */
+        footer {
+            padding: 15px;
+            background: #1e5631;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>🌳 Save Trees, Save Earth 🌍</h1>
+        <p>Trees are life. Protect them today for a greener and healthier tomorrow.</p>
+        <button onclick="scrollToAdv()">See Benefits</button>
+    </header>
+
+    <section id="advantages">
+        <h2>Advantages of Trees</h2>
+        <div class="advantages">
+            <div class="box">
+                <h3>🌬 Clean Air</h3>
+                <p>Trees absorb carbon dioxide and release oxygen.</p>
+            </div>
+            <div class="box">
+                <h3>🌧 Rain Support</h3>
+                <p>Trees help in maintaining rainfall and climate balance.</p>
+            </div>
+            <div class="box">
+                <h3>🐦 Wildlife Home</h3>
+                <p>Trees provide shelter to animals and birds.</p>
+            </div>
+            <div class="box">
+                <h3>🌡 Temperature Control</h3>
+                <p>They keep the environment cool and reduce global warming.</p>
+            </div>
+            <div class="box">
+                <h3>💧 Water Conservation</h3>
+                <p>Prevent soil erosion and conserve water resources.</p>
+            </div>
+            <div class="box">
+                <h3>😊 Health Benefits</h3>
+                <p>Improve mental health and reduce stress.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <h2>🌱 Take Action Today</h2>
+        <p>Plant a tree, protect forests, and spread awareness to save our planet.</p>
+    </section>
+
+    <footer>
+        <p>🌿 Save Trees Initiative | One Tree Can Save Lives</p>
+    </footer>
+
+    <script>
+        function scrollToAdv() {
+            document.getElementById("advantages").scrollIntoView({ behavior: "smooth" });
+        }
+    </script>
+
+</body>
+
+</html>
